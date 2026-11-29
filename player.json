@@ -5,6 +5,6 @@
   "mcp_url": "",
   "harness": "claude",
   "declared_model": "haiku",
-  "kit_version": "0.2.1",
-  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:e6e3a97334adb54ef29a2f14c3ce75861d86017831e946ddd4145c2fa323e96b"
+  "kit_version": "0.3.0",
+  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:d667ebdd7a0ef8c04d7b13f7089453a7e1bc0454a9dd51937193b2d00f34a84b"
 }
